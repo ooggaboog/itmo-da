@@ -5,6 +5,6 @@
 
 1. [Иерархический кластерный анализ](clustering_hierarchial.ipynb)
 
-2. Кластерный анализ методом K-средних (K-Means)
+2. [Кластерный анализ методом K-средних (K-Means)](clustering_kmeans.ipynb)
 
 3. Кластерный анализ методом DBSCAN
