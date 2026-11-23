@@ -7,4 +7,4 @@
 
 2. [Кластерный анализ методом K-средних (K-Means)](clustering_kmeans.ipynb)
 
-3. Кластерный анализ методом DBSCAN
+3. [Кластерный анализ методом DBSCAN](clustering_dbscan.ipynb)
