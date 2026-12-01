@@ -8,3 +8,5 @@
 2. [Кластерный анализ методом K-средних (K-Means)](clustering_kmeans.ipynb)
 
 3. [Кластерный анализ методом DBSCAN](clustering_dbscan.ipynb)
+
+4. [Интерактивный аналитический дашборд](dashboard/README.md)
