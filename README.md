@@ -10,3 +10,5 @@
 3. [Кластерный анализ методом DBSCAN](clustering_dbscan.ipynb)
 
 4. [Интерактивный аналитический дашборд](dashboard/README.md)
+
+5. [Проверка статистических гипотез](hypothesis_testing.ipynb)
